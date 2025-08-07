@@ -1,0 +1,4 @@
+root: "C:\Users\Shaan\Downloads\doctor-appointment-website-master\doctor-appointment-website-master" 
+path: C:\Program Files\nodejs 
+arch: 64 
+proxy: none
